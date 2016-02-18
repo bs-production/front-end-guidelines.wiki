@@ -1,4 +1,5 @@
-     [[cn-logo]]  - For The CN Logos In The Footer
+For The CN Logos In The Footer
+     [[cn-logo]]
 
 Geo City Scroll
 
