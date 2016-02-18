@@ -1,4 +1,5 @@
 For The CN Logos In The Footer
+
      [[cn-logo]]
 
 Geo City Scroll
@@ -11,4 +12,6 @@ Single Silo Nav (currently for BamBam template only)
 
      [[single_silo_nav]] 
 
-    [[service_area_google_map]] - Generate Google Maps
+Generate Google Maps
+
+    [[service_area_google_map]] 
