@@ -1,5 +1,13 @@
-# 9/16/16
--
+# 9/23/16
+- New Options for Service Area and Row Of Services - 
+- https://github.com/bs-production/front-end-guidelines/blob/4ea0f4a7ec17c7046f072b7fed2c27675ac9bcd1/site-templates.md
+Sprucer - 
+https://sprucer.herokuapp.com/
+Code -https://github.com/johnsiwicki/mini-spruce-generator/blob/master/server.js
+
+# 9/16/16 
+
+-Chris R SVG Breakdown |  Link to slides https://github.com/bs-production/front-end-guidelines/blob/master/bama-template-svg-service-icons.md
 
 # 9/9/16 
 - Showcase How to edit and how new FSI Site works
