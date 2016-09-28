@@ -1,3 +1,11 @@
+# 9/16/16
+-
+
+# 9/9/16 
+- Showcase How to edit and how new FSI Site works
+- Recap Responsive Cleanup Project
+- Devtools Network Tab (Show how to find bad resources and throttle web speed)
+
 # 9/2/16
 - City Pages update link text
 - Template guide
