@@ -1,3 +1,8 @@
+# 9/30/16
+- 
+- 
+-
+
 # 9/23/16
 - New Options for Service Area and Row Of Services - 
 - https://github.com/bs-production/front-end-guidelines/blob/4ea0f4a7ec17c7046f072b7fed2c27675ac9bcd1/site-templates.md
