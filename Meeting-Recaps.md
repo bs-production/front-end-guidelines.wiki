@@ -1,7 +1,7 @@
 # 9/30/16
-- 
-- 
--
+- Supernav Updates 
+- Social Footer Token 
+- Form Updates
 
 # 9/23/16
 - New Options for Service Area and Row Of Services - 
