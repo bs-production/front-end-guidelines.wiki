@@ -1,14 +1,15 @@
 #10/7/16 
+- Sprucer Template Updates
+- New Templates Helping PPC 
+- Thing Link Plugin(https://github.com/bs-production/front-end-guidelines/tree/master/plugins/thingy-linky)
+- Sneak Peek at a new Before and After Widget 
+- New Ideas for Training (Team Pair Coding) 
 - 
--
--
--
 
 # 9/30/16
 - Supernav Updates 
 - Social Footer Token 
 - Form Updates
-
 - Cool Animations - https://michalsnik.github.io/aos/ http://prinzhorn.github.io/skrollr/
  
 
