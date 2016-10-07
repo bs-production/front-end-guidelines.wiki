@@ -4,7 +4,6 @@
 - Thing Link Plugin(https://github.com/bs-production/front-end-guidelines/tree/master/plugins/thingy-linky)
 - Sneak Peek at a new Before and After Widget 
 - New Ideas for Training (Team Pair Coding) 
-- 
 
 # 9/30/16
 - Supernav Updates 
