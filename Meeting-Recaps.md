@@ -2,7 +2,7 @@
 - Sprucer Template Updates
 - New Templates Helping PPC 
 - Thing Link Plugin(https://github.com/bs-production/front-end-guidelines/tree/master/plugins/thingy-linky)
-- Sneak Peek at a new Before and After Widget 
+- Sneak Peek at a new Before and After Widget (http://www.quality1stbasementsystems.com/?test=1)
 - New Ideas for Training (Team Pair Coding) 
 
 # 9/30/16
