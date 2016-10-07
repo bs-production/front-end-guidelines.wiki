@@ -1,5 +1,5 @@
 #10/7/16 
-- Sprucer Template Updates
+- Sprucer Template Updates - Now Pulling Files from central location 
 - New Templates Helping PPC 
 - Thing Link Plugin(https://github.com/bs-production/front-end-guidelines/tree/master/plugins/thingy-linky)
 - Sneak Peek at a new Before and After Widget (http://www.quality1stbasementsystems.com/?test=1)
