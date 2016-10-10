@@ -1,3 +1,12 @@
+#10/1416 
+
+- D-N-S (When in doubt ask a question before you flip a site live. Better to be late than wrong)
+- 
+
+- Articles 
+ -- https://medium.com/web-development-zone/useful-docs-and-guides-for-front-end-developers-6a13fc395783#.whfyk9ny5 
+ -- https://www.lottejackson.com/learning/supports-will-change-your-life
+
 #10/7/16 
 - Sprucer Template Updates - Now Pulling Files from (https://github.com/bs-production/spruce-template) 
 - New Templates Helping PPC 
