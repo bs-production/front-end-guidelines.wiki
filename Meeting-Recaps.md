@@ -3,6 +3,8 @@
 - D-N-S (When in doubt ask a question before you flip a site live. Better to be late than wrong)
 - Check Your Work
 
+- Halloween Ideas
+
 - Things http://khan.github.io/tota11y/
 - API Walkthrough http://codepen.io/siwicki/pen/jrxvPr
 
