@@ -1,3 +1,7 @@
+#10/22/16
+
+- Templates Support (Do we still need to keep the dropdown updated or can we stick with devtest22 and generator.) 
+
 #10/14/16
 
 - D-N-S (When in doubt ask a question before you flip a site live. Better to be late than wrong)
