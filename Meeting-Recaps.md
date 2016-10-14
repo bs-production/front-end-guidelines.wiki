@@ -2,12 +2,11 @@
 
 - D-N-S (When in doubt ask a question before you flip a site live. Better to be late than wrong)
 - Check Your Work
-
 - Halloween Ideas
 
+- Sophie's Demo http://devtest152.basementsite.com/
+
 - Things http://khan.github.io/tota11y/
-
-
 - Things To Share 
 - API Walkthrough http://codepen.io/siwicki/pen/jrxvPr
  - https://medium.com/web-development-zone/useful-docs-and-guides-for-front-end-developers-6a13fc395783#.whfyk9ny5 
