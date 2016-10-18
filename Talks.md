@@ -1,1 +1,4 @@
-[http://info.usertesting.com/10_2016_OnDemand_Webinar_CarolSmith_Confirmation.html?utm_source=mkto&utm_medium=email&utm_campaign=carol-smith-webinar&utm_content=followup](UX In Action)
+UX In Action - https://goo.gl/TrGaNm
+
+10 Things You Can (and Should) Do With SVG - https://goo.gl/UY6fTV
+
