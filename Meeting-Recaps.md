@@ -1,6 +1,6 @@
 #10/22/16
 
-- Templates Support (Do we still need to keep the dropdown updated or can we stick with devtest22 and generator.) 
+- Templates Support (FULL GENERATION) 
 - Six City 
 - Homepages in the CMS 
 - 
