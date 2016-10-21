@@ -3,7 +3,7 @@
 - Templates Support (FULL GENERATION) 
 - Six City 
 - Homepages in the CMS 
-- 
+- JS http://alistapart.com/article/javascript-for-web-designers
 
 #10/14/16
 
