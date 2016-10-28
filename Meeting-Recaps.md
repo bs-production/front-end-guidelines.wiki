@@ -1,5 +1,6 @@
 #10/29/16
-- 
+- API Walkthrough http://codepen.io/siwicki/pen/jrxvPr
+- AJAX DEEP - treehouseblog.basementsite.com/test.html
 
 #10/22/16
 
@@ -18,7 +19,6 @@
 
 - Things http://khan.github.io/tota11y/
 - Things To Share 
-- API Walkthrough http://codepen.io/siwicki/pen/jrxvPr
  - https://medium.com/web-development-zone/useful-docs-and-guides-for-front-end-developers-6a13fc395783#.whfyk9ny5 
  - https://www.lottejackson.com/learning/supports-will-change-your-life
  - https://www.sitepoint.com/atoz-css-screencast-nth-child/ 
