@@ -1,6 +1,7 @@
 #10/29/16
 - API Walkthrough http://codepen.io/siwicki/pen/jrxvPr
 - AJAX DEEP - treehouseblog.basementsite.com/test.html
+- Lunch and Learn Thursday
 
 #10/22/16
 
