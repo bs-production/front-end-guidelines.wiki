@@ -2,6 +2,7 @@
 - API Walkthrough http://codepen.io/siwicki/pen/jrxvPr
 - AJAX DEEP - treehouseblog.basementsite.com/test.html
 - Lunch and Learn Thursday
+- Homepage updates READ - https://github.com/bs-production/front-end-guidelines/blob/master/homepage-in-cms.md
 
 #10/22/16
 
