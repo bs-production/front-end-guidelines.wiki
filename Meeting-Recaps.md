@@ -1,5 +1,7 @@
 #11/11/16
 - Homepage Index https://cl.ly/i54g
+- PTO Update Don't Hate Me
+- Cool stuff http://codepen.io/collection/nMgKxJ/#
 
 #11/4/16
 - Lauren BBB Demo
