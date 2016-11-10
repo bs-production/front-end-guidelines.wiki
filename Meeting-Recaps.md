@@ -1,5 +1,10 @@
+#11/11/16
+- Homepage Index https://cl.ly/i54g
+
 #11/4/16
 - Lauren BBB Demo
+- Homepages - New Idea
+- Changing Deadlines for Main Messages 
 
 #10/29/16
 - API Walkthrough http://codepen.io/siwicki/pen/jrxvPr
