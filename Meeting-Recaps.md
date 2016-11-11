@@ -1,3 +1,9 @@
+#11/18/16
+- Planning Your Day 
+- CMS Refresher
+- Special Guest Speaker ()
+- 
+
 #11/11/16
 - Homepage Index https://cl.ly/i54g
 - PTO Update Don't Hate Me
