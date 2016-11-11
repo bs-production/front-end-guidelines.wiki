@@ -2,6 +2,7 @@
 - Planning Your Day 
 - CMS Refresher
 - Special Guest Speaker ()
+- Pick a Lyndia Class To Start 
 
 #11/11/16
 - Homepage Index https://cl.ly/i54g
