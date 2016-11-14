@@ -1,7 +1,7 @@
 #11/18/16
 - Planning Your Day 
 - CMS Refresher
-- Special Guest Speaker ()
+- Special Guest Speaker (EA Talking LB)
 - Pick a Lyndia Class To Start 
 
 #11/11/16
