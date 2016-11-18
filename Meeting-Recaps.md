@@ -1,8 +1,13 @@
-#11/18/16
+#12/2/16
 - Planning Your Day 
 - CMS Refresher
 - Special Guest Speaker (EA Talking LB)
 - Pick a Lyndia Class To Start 
+
+#11/18/16
+- City Scrolling
+- Updates for the generator 
+- VR fun 
 
 #11/11/16
 - Homepage Index https://cl.ly/i54g
