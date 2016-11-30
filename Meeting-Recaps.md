@@ -1,5 +1,6 @@
 #12/2/16
 - Planning Your Day 
+- Go Over Site Flipping Checklist
 - CMS Refresher
 - Special Guest Speaker (EA Talking LB)
 - Pick a Lyndia Class To Start 
