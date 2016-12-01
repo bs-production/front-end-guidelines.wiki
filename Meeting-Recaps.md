@@ -1,9 +1,9 @@
 #12/2/16
 - Planning Your Day 
-- Go Over Site Flipping Checklist
-- CMS Refresher
-- Special Guest Speaker (EA Talking LB)
-- Pick a Lyndia Class To Start 
+- Go Over Site Flipping Checklist New Items
+ 
+- Special Guest Speaker  
+- Pick a Lyndia Class To Start (CSS Animation)
 
 #11/18/16
 - City Scrolling
