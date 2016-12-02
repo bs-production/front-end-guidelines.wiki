@@ -1,6 +1,7 @@
 #12/2/16
 - Planning Your Day 
 - Go Over Site Flipping Checklist New Items
+   - Video http://www.weathertitesystems.com/
 - MM on Mobile
 - FRS Check Borders (Site Specific Tokens)
 - Pick a Lyndia Class To Start (CSS Animation)
