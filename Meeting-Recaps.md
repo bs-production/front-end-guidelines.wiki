@@ -1,7 +1,7 @@
 #12/2/16
 - Planning Your Day 
 - Go Over Site Flipping Checklist New Items
- 
+- FRS Check Borders (Site Specific Tokens)
 - Special Guest Speaker  
 - Pick a Lyndia Class To Start (CSS Animation)
 
