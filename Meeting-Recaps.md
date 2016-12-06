@@ -1,3 +1,7 @@
+#12/9/16
+- Year In Review 
+  - We Did Things - https://docs.google.com/document/d/1Z_J7IItiRNE-0_P7YBA2hmv4jlN1XlhqtdL_dzpkYT4/edit?usp=sharing
+
 #12/2/16
 - Planning Your Day 
 - Go Over Site Flipping Checklist New Items
