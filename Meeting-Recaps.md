@@ -1,3 +1,9 @@
+#12/16/16
+- Current projects
+- Should we redesign the About Us page layout and widgets?
+- Christmas Gift do's & don'ts
+- Who plays an instrument?
+
 #12/9/16
 - New Templates - CHECK THE HEAD 
 - Year In Review 
