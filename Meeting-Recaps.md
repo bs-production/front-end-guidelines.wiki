@@ -1,3 +1,8 @@
+#12/30/16
+- 2017 Preview
+- Javascript 30 https://javascript30.com/
+- INLINE WIDGETS
+
 #12/16/16
 - Current projects
 - Should we redesign the About Us page layout and widgets?
